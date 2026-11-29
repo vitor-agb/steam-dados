@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-11-28T17:16:37+00:00",
- "total": 129,
+ "atualizado_em": "2026-11-29T17:19:09+00:00",
+ "total": 131,
  "dados": [
   {
    "appid": 1473350,
@@ -458,6 +458,13 @@
    "percentual": 0.0
   },
   {
+   "appid": 1449560,
+   "nome": "Metro Exodus Enhanced Edition",
+   "conquistas_feitas": 0,
+   "conquistas_total": 68,
+   "percentual": 0.0
+  },
+  {
    "appid": 1446780,
    "nome": "MONSTER HUNTER RISE",
    "conquistas_feitas": 1,
@@ -614,9 +621,9 @@
   {
    "appid": 391220,
    "nome": "Rise of the Tomb Raider",
-   "conquistas_feitas": 48,
+   "conquistas_feitas": 54,
    "conquistas_total": 143,
-   "percentual": 33.6
+   "percentual": 37.8
   },
   {
    "appid": 2764460,
@@ -871,6 +878,13 @@
    "percentual": 16.7
   },
   {
+   "appid": 2186680,
+   "nome": "Warhammer 40,000: Rogue Trader",
+   "conquistas_feitas": 0,
+   "conquistas_total": 133,
+   "percentual": 0.0
+  },
+  {
    "appid": 2183900,
    "nome": "Warhammer 40,000: Space Marine 2",
    "conquistas_feitas": 27,
@@ -880,9 +894,9 @@
   {
    "appid": 3669620,
    "nome": "Warhammer Survivors",
-   "conquistas_feitas": 2,
+   "conquistas_feitas": 3,
    "conquistas_total": 51,
-   "percentual": 3.9
+   "percentual": 5.9
   },
   {
    "appid": 1527950,

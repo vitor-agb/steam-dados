@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28T17:15:04+00:00",
+ "atualizado_em": "2026-11-29T17:17:39+00:00",
  "total": 257,
  "dados": [
   {
@@ -950,9 +950,9 @@
   {
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
-   "horas": 0.0,
-   "horas_ultimas_2_semanas": 0.0,
-   "ultima_vez_jogado": null
+   "horas": 2.6,
+   "horas_ultimas_2_semanas": 2.6,
+   "ultima_vez_jogado": "2026-11-29"
   },
   {
    "appid": 43160,
@@ -1237,8 +1237,8 @@
   {
    "appid": 391220,
    "nome": "Rise of the Tomb Raider",
-   "horas": 25.8,
-   "horas_ultimas_2_semanas": 25.8,
+   "horas": 28.3,
+   "horas_ultimas_2_semanas": 28.3,
    "ultima_vez_jogado": "2026-11-28"
   },
   {
@@ -1258,9 +1258,9 @@
   {
    "appid": 526870,
    "nome": "Satisfactory",
-   "horas": 573.2,
-   "horas_ultimas_2_semanas": 3.6,
-   "ultima_vez_jogado": "2026-11-24"
+   "horas": 574.9,
+   "horas_ultimas_2_semanas": 5.3,
+   "ultima_vez_jogado": "2026-11-29"
   },
   {
    "appid": 813540,
@@ -1609,7 +1609,7 @@
    "appid": 203160,
    "nome": "Tomb Raider",
    "horas": 15.8,
-   "horas_ultimas_2_semanas": 3.7,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-11-15"
   },
   {
@@ -1700,14 +1700,14 @@
    "appid": 1611910,
    "nome": "Warhammer 40,000: Chaos Gate - Daemonhunters",
    "horas": 9.1,
-   "horas_ultimas_2_semanas": 5.6,
+   "horas_ultimas_2_semanas": 3.9,
    "ultima_vez_jogado": "2026-11-20"
   },
   {
    "appid": 1361210,
    "nome": "Warhammer 40,000: Darktide",
    "horas": 9.8,
-   "horas_ultimas_2_semanas": 4.2,
+   "horas_ultimas_2_semanas": 2.8,
    "ultima_vez_jogado": "2026-11-20"
   },
   {
@@ -1720,9 +1720,9 @@
   {
    "appid": 2186680,
    "nome": "Warhammer 40,000: Rogue Trader",
-   "horas": 0.0,
-   "horas_ultimas_2_semanas": 0.0,
-   "ultima_vez_jogado": null
+   "horas": 2.5,
+   "horas_ultimas_2_semanas": 2.5,
+   "ultima_vez_jogado": "2026-11-29"
   },
   {
    "appid": 2183900,
@@ -1734,9 +1734,9 @@
   {
    "appid": 3669620,
    "nome": "Warhammer Survivors",
-   "horas": 3.1,
-   "horas_ultimas_2_semanas": 1.7,
-   "ultima_vez_jogado": "2026-11-17"
+   "horas": 3.9,
+   "horas_ultimas_2_semanas": 1.1,
+   "ultima_vez_jogado": "2026-11-29"
   },
   {
    "appid": 552500,
