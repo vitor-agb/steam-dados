@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-11-30T21:48:43+00:00",
- "total": 131,
+ "atualizado_em": "2026-12-02T06:20:09+00:00",
+ "total": 132,
  "dados": [
   {
    "appid": 1473350,
@@ -460,9 +460,9 @@
   {
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
-   "conquistas_feitas": 0,
+   "conquistas_feitas": 5,
    "conquistas_total": 68,
-   "percentual": 0.0
+   "percentual": 7.4
   },
   {
    "appid": 1446780,
@@ -645,6 +645,13 @@
    "conquistas_feitas": 7,
    "conquistas_total": 34,
    "percentual": 20.6
+  },
+  {
+   "appid": 750920,
+   "nome": "Shadow of the Tomb Raider",
+   "conquistas_feitas": 7,
+   "conquistas_total": 99,
+   "percentual": 7.1
   },
   {
    "appid": 2162800,
