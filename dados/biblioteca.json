@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T06:18:47+00:00",
+ "atualizado_em": "2026-12-03T10:49:30+00:00",
  "total": 257,
  "dados": [
   {
@@ -1286,9 +1286,9 @@
   {
    "appid": 750920,
    "nome": "Shadow of the Tomb Raider",
-   "horas": 4.7,
-   "horas_ultimas_2_semanas": 4.7,
-   "ultima_vez_jogado": "2026-12-02"
+   "horas": 5.0,
+   "horas_ultimas_2_semanas": 5.0,
+   "ultima_vez_jogado": "2026-12-03"
   },
   {
    "appid": 418240,
@@ -1700,14 +1700,14 @@
    "appid": 1611910,
    "nome": "Warhammer 40,000: Chaos Gate - Daemonhunters",
    "horas": 9.1,
-   "horas_ultimas_2_semanas": 2.1,
+   "horas_ultimas_2_semanas": 0.8,
    "ultima_vez_jogado": "2026-11-20"
   },
   {
    "appid": 1361210,
    "nome": "Warhammer 40,000: Darktide",
    "horas": 9.8,
-   "horas_ultimas_2_semanas": 1.2,
+   "horas_ultimas_2_semanas": 0.6,
    "ultima_vez_jogado": "2026-11-20"
   },
   {
