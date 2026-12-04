@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-03T10:49:51+00:00",
- "total": 796,
+ "atualizado_em": "2026-12-04T17:32:43+00:00",
+ "total": 795,
  "dados": [
   {
    "appid": 12210,
@@ -37,8 +37,8 @@
   {
    "appid": 257850,
    "nome": "Hyper Light Drifter",
-   "preco": "R$9,24",
-   "desconto_percentual": 75,
+   "preco": "R$36,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-04-15"
   },
@@ -133,16 +133,16 @@
   {
    "appid": 424840,
    "nome": "Little Nightmares",
-   "preco": "R$21,22",
-   "desconto_percentual": 75,
+   "preco": "R$84,90",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-08-26"
   },
   {
    "appid": 428660,
    "nome": "Deliver Us The Moon",
-   "preco": "R$47,49",
-   "desconto_percentual": null,
+   "preco": "R$8,54",
+   "desconto_percentual": 82,
    "prioridade": 0,
    "adicionado_em": "2024-10-16"
   },
@@ -229,8 +229,8 @@
   {
    "appid": 589360,
    "nome": "Ni no Kuni™ II: Revenant Kingdom",
-   "preco": "R$51,36",
-   "desconto_percentual": 85,
+   "preco": "R$257,90",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-02-07"
   },
@@ -253,8 +253,8 @@
   {
    "appid": 606160,
    "nome": "ROUTINE",
-   "preco": "R$73,99",
-   "desconto_percentual": null,
+   "preco": "R$73,42",
+   "desconto_percentual": 46,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -381,16 +381,16 @@
   {
    "appid": 801800,
    "nome": "Atomfall",
-   "preco": "R$40,49",
-   "desconto_percentual": 70,
+   "preco": "R$134,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-03-23"
   },
   {
    "appid": 841190,
    "nome": "Honey, I Joined a Cult",
-   "preco": "R$115,90",
-   "desconto_percentual": null,
+   "preco": "R$31,62",
+   "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2024-01-30"
   },
@@ -437,8 +437,8 @@
   {
    "appid": 867210,
    "nome": "Songs of Conquest",
-   "preco": "R$116,29",
-   "desconto_percentual": null,
+   "preco": "R$29,07",
+   "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2025-01-18"
   },
@@ -477,8 +477,8 @@
   {
    "appid": 911430,
    "nome": "Good Company",
-   "preco": "R$47,49",
-   "desconto_percentual": null,
+   "preco": "R$28,49",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2024-10-16"
   },
@@ -549,8 +549,8 @@
   {
    "appid": 979110,
    "nome": "Space Haven",
-   "preco": "R$49,99",
-   "desconto_percentual": null,
+   "preco": "R$16,99",
+   "desconto_percentual": 66,
    "prioridade": 0,
    "adicionado_em": "2024-10-27"
   },
@@ -565,8 +565,8 @@
   {
    "appid": 990380,
    "nome": "METAL EDEN",
-   "preco": "R$19,80",
-   "desconto_percentual": 80,
+   "preco": "R$99,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-11-06"
   },
@@ -621,16 +621,16 @@
   {
    "appid": 1049410,
    "nome": "Superliminal",
-   "preco": "R$59,99",
-   "desconto_percentual": null,
+   "preco": "R$23,99",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2023-06-27"
   },
   {
    "appid": 1052990,
    "nome": "A Monster's Expedition",
-   "preco": "R$59,99",
-   "desconto_percentual": null,
+   "preco": "R$17,99",
+   "desconto_percentual": 70,
    "prioridade": 0,
    "adicionado_em": "2023-04-07"
   },
@@ -733,8 +733,8 @@
   {
    "appid": 1116050,
    "nome": "Starminer",
-   "preco": "R$99,99",
-   "desconto_percentual": null,
+   "preco": "R$79,99",
+   "desconto_percentual": 20,
    "prioridade": 0,
    "adicionado_em": "2024-10-06"
   },
@@ -749,16 +749,16 @@
   {
    "appid": 1129580,
    "nome": "Medieval Dynasty",
-   "preco": "R$129,00",
-   "desconto_percentual": null,
+   "preco": "R$64,50",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2024-11-10"
   },
   {
    "appid": 1139980,
    "nome": "Travellers Rest",
-   "preco": "R$49,49",
-   "desconto_percentual": null,
+   "preco": "R$34,64",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2023-07-23"
   },
@@ -789,8 +789,8 @@
   {
    "appid": 1153640,
    "nome": "Chorus",
-   "preco": "R$12,40",
-   "desconto_percentual": 90,
+   "preco": "R$124,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-08-26"
   },
@@ -845,8 +845,8 @@
   {
    "appid": 1190970,
    "nome": "House Flipper 2",
-   "preco": "R$97,19",
-   "desconto_percentual": null,
+   "preco": "R$53,45",
+   "desconto_percentual": 45,
    "prioridade": 0,
    "adicionado_em": "2024-02-07"
   },
@@ -861,8 +861,8 @@
   {
    "appid": 1201270,
    "nome": "A Space for the Unbound",
-   "preco": "R$59,99",
-   "desconto_percentual": null,
+   "preco": "R$29,99",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2023-12-22"
   },
@@ -917,8 +917,8 @@
   {
    "appid": 1244460,
    "nome": "Jurassic World Evolution 2",
-   "preco": "R$38,39",
-   "desconto_percentual": 70,
+   "preco": "R$27,49",
+   "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2024-11-03"
   },
@@ -1037,16 +1037,16 @@
   {
    "appid": 1284190,
    "nome": "The Planet Crafter",
-   "preco": "R$66,59",
-   "desconto_percentual": null,
+   "preco": "R$33,29",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2025-07-08"
   },
   {
    "appid": 1285190,
    "nome": "Borderlands 4",
-   "preco": "R$249,95",
-   "desconto_percentual": 50,
+   "preco": "R$379,90",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-08-20"
   },
@@ -1061,7 +1061,7 @@
   {
    "appid": 1286990,
    "nome": "CONSCRIPT: Director’s Cut",
-   "preco": "R$21,60",
+   "preco": "R$16,19",
    "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2024-07-29"
@@ -1093,16 +1093,16 @@
   {
    "appid": 1299690,
    "nome": "Gori: Cuddly Carnage",
-   "preco": "R$54,07",
-   "desconto_percentual": null,
+   "preco": "R$20,18",
+   "desconto_percentual": 69,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
   {
    "appid": 1306630,
    "nome": "Lost Ruins",
-   "preco": "R$59,99",
-   "desconto_percentual": null,
+   "preco": "R$23,99",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -1189,8 +1189,8 @@
   {
    "appid": 1337920,
    "nome": "Serial Cleaners",
-   "preco": "R$31,20",
-   "desconto_percentual": 70,
+   "preco": "R$104,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -1299,14 +1299,6 @@
    "adicionado_em": "2024-12-12"
   },
   {
-   "appid": 1366540,
-   "nome": "Dyson Sphere Program",
-   "preco": "R$44,43",
-   "desconto_percentual": null,
-   "prioridade": 0,
-   "adicionado_em": "2023-03-27"
-  },
-  {
    "appid": 1368030,
    "nome": "ANNO: Mutationem",
    "preco": "R$54,99",
@@ -1317,8 +1309,8 @@
   {
    "appid": 1368130,
    "nome": "Park Beyond",
-   "preco": "R$66,98",
-   "desconto_percentual": 80,
+   "preco": "R$134,90",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-19"
   },
@@ -1349,8 +1341,8 @@
   {
    "appid": 1371980,
    "nome": "No Rest for the Wicked",
-   "preco": "R$116,99",
-   "desconto_percentual": null,
+   "preco": "R$81,89",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2024-03-23"
   },
@@ -1405,8 +1397,8 @@
   {
    "appid": 1392860,
    "nome": "Little Nightmares III",
-   "preco": "R$159,21",
-   "desconto_percentual": 42,
+   "preco": "R$182,90",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-08-20"
   },
@@ -1445,16 +1437,16 @@
   {
    "appid": 1426450,
    "nome": "Age of Darkness: Final Stand",
-   "preco": "R$82,99",
-   "desconto_percentual": null,
+   "preco": "R$41,49",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2025-01-16"
   },
   {
    "appid": 1428100,
    "nome": "Instruments of Destruction",
-   "preco": "R$54,99",
-   "desconto_percentual": null,
+   "preco": "R$21,99",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2023-09-02"
   },
@@ -1565,24 +1557,24 @@
   {
    "appid": 1477940,
    "nome": "Unknown 9: Awakening",
-   "preco": "R$54,45",
-   "desconto_percentual": 50,
+   "preco": "R$86,90",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-08-20"
   },
   {
    "appid": 1479730,
    "nome": "Commandos: Origins",
-   "preco": "R$219,00",
-   "desconto_percentual": null,
+   "preco": "R$131,40",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2025-04-10"
   },
   {
    "appid": 1486920,
    "nome": "Tempest Rising",
-   "preco": "R$74,19",
-   "desconto_percentual": 45,
+   "preco": "R$134,90",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-08-10"
   },
@@ -1677,8 +1669,8 @@
   {
    "appid": 1534840,
    "nome": "Hyper Light Breaker",
-   "preco": "R$87,51",
-   "desconto_percentual": 22,
+   "preco": "R$87,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -1741,8 +1733,8 @@
   {
    "appid": 1575810,
    "nome": "Wander Stars",
-   "preco": "R$83,99",
-   "desconto_percentual": null,
+   "preco": "R$41,99",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2024-06-12"
   },
@@ -1941,24 +1933,24 @@
   {
    "appid": 1640300,
    "nome": "Project Warlock II",
-   "preco": "R$32,99",
-   "desconto_percentual": null,
+   "preco": "R$19,79",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2025-06-01"
   },
   {
    "appid": 1641960,
    "nome": "Forever Skies",
-   "preco": "R$49,20",
-   "desconto_percentual": null,
+   "preco": "R$32,03",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2024-03-16"
   },
   {
    "appid": 1643320,
    "nome": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-   "preco": "R$223,30",
-   "desconto_percentual": 30,
+   "preco": "R$143,40",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2024-01-17"
   },
@@ -2013,8 +2005,8 @@
   {
    "appid": 1669480,
    "nome": "Firefighting Simulator: Ignite",
-   "preco": "R$45,89",
-   "desconto_percentual": 50,
+   "preco": "R$91,79",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-06-29"
   },
@@ -2157,8 +2149,8 @@
   {
    "appid": 1715590,
    "nome": "Wizordum",
-   "preco": "R$59,99",
-   "desconto_percentual": null,
+   "preco": "R$56,24",
+   "desconto_percentual": 26,
    "prioridade": 0,
    "adicionado_em": "2024-01-11"
   },
@@ -2285,8 +2277,8 @@
   {
    "appid": 1774580,
    "nome": "STAR WARS Jedi: Survivor™",
-   "preco": "R$44,85",
-   "desconto_percentual": 85,
+   "preco": "R$299,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-04-16"
   },
@@ -2437,8 +2429,8 @@
   {
    "appid": 1819460,
    "nome": "Mika and The Witch's Mountain",
-   "preco": "R$21,54",
-   "desconto_percentual": 69,
+   "preco": "R$59,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-01-21"
   },
@@ -2461,8 +2453,8 @@
   {
    "appid": 1824580,
    "nome": "Dungeon Drafters",
-   "preco": "R$73,99",
-   "desconto_percentual": null,
+   "preco": "R$36,99",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2024-06-09"
   },
@@ -2501,8 +2493,8 @@
   {
    "appid": 1845910,
    "nome": "Dragon Age™: The Veilguard",
-   "preco": "R$62,25",
-   "desconto_percentual": 75,
+   "preco": "R$249,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-17"
   },
@@ -2589,8 +2581,8 @@
   {
    "appid": 1875060,
    "nome": "Reus 2",
-   "preco": "R$19,99",
-   "desconto_percentual": 60,
+   "preco": "R$49,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-17"
   },
@@ -2741,16 +2733,16 @@
   {
    "appid": 1939970,
    "nome": "Nobody Wants to Die",
-   "preco": "R$12,40",
-   "desconto_percentual": 90,
+   "preco": "R$124,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-08-01"
   },
   {
    "appid": 1941410,
    "nome": "The Cub",
-   "preco": "R$44,38",
-   "desconto_percentual": null,
+   "preco": "R$14,32",
+   "desconto_percentual": 68,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -2909,8 +2901,8 @@
   {
    "appid": 2001760,
    "nome": "Beast of Reincarnation",
-   "preco": "R$149,99",
-   "desconto_percentual": 25,
+   "preco": "R$199,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-08-02"
   },
@@ -2989,8 +2981,8 @@
   {
    "appid": 2054970,
    "nome": "Dragon's Dogma 2",
-   "preco": "R$169,00",
-   "desconto_percentual": null,
+   "preco": "R$126,75",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2023-07-03"
   },
@@ -3093,16 +3085,16 @@
   {
    "appid": 2073250,
    "nome": "Rift of the NecroDancer",
-   "preco": "R$59,99",
-   "desconto_percentual": null,
+   "preco": "R$11,99",
+   "desconto_percentual": 80,
    "prioridade": 0,
    "adicionado_em": "2025-02-18"
   },
   {
    "appid": 2075800,
    "nome": "STAR WARS Zero Company™",
-   "preco": "R$159,20",
-   "desconto_percentual": 20,
+   "preco": "R$199,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-08-16"
   },
@@ -3469,16 +3461,16 @@
   {
    "appid": 2218750,
    "nome": "Halls of Torment",
-   "preco": "R$19,99",
-   "desconto_percentual": null,
+   "preco": "R$14,99",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2024-10-22"
   },
   {
    "appid": 2230110,
    "nome": "Fae Farm",
-   "preco": "R$88,99",
-   "desconto_percentual": null,
+   "preco": "R$28,47",
+   "desconto_percentual": 68,
    "prioridade": 0,
    "adicionado_em": "2023-07-03"
   },
@@ -3549,8 +3541,8 @@
   {
    "appid": 2272400,
    "nome": "Station to Station",
-   "preco": "R$21,99",
-   "desconto_percentual": 60,
+   "preco": "R$54,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -3573,8 +3565,8 @@
   {
    "appid": 2277560,
    "nome": "WUCHANG: Fallen Feathers",
-   "preco": "R$139,30",
-   "desconto_percentual": 30,
+   "preco": "R$199,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-24"
   },
@@ -3589,8 +3581,8 @@
   {
    "appid": 2292800,
    "nome": "Blacksmith Master",
-   "preco": "R$14,99",
-   "desconto_percentual": 50,
+   "preco": "R$33,19",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-07-29"
   },
@@ -3653,8 +3645,8 @@
   {
    "appid": 2316580,
    "nome": "Tales of Kenzera™: ZAU",
-   "preco": "R$38,15",
-   "desconto_percentual": 65,
+   "preco": "R$109,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-12-15"
   },
@@ -3781,8 +3773,8 @@
   {
    "appid": 2355150,
    "nome": "Mudborne: Frog Management Sim",
-   "preco": "R$18,54",
-   "desconto_percentual": 30,
+   "preco": "R$26,49",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-03-23"
   },
@@ -4101,8 +4093,8 @@
   {
    "appid": 2483190,
    "nome": "Forza Horizon 6",
-   "preco": "R$224,25",
-   "desconto_percentual": 25,
+   "preco": "R$299,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-01-25"
   },
@@ -4125,8 +4117,8 @@
   {
    "appid": 2487300,
    "nome": "Docked",
-   "preco": "R$65,93",
-   "desconto_percentual": 34,
+   "preco": "R$99,90",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-08-31"
   },
@@ -4165,8 +4157,8 @@
   {
    "appid": 2510710,
    "nome": "Kunitsu-Gami: Path of the Goddess",
-   "preco": "R$179,00",
-   "desconto_percentual": null,
+   "preco": "R$134,25",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2024-08-26"
   },
@@ -4245,8 +4237,8 @@
   {
    "appid": 2564520,
    "nome": "Lost in Random: The Eternal Die",
-   "preco": "R$53,45",
-   "desconto_percentual": 33,
+   "preco": "R$60,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-06-18"
   },
@@ -4269,8 +4261,8 @@
   {
    "appid": 2582140,
    "nome": "Seafarer: The Ship Simulator",
-   "preco": "R$34,91",
-   "desconto_percentual": 60,
+   "preco": "R$87,29",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-06-29"
   },
@@ -4397,8 +4389,8 @@
   {
    "appid": 2638890,
    "nome": "Onimusha: Way of the Sword",
-   "preco": "R$299,00",
-   "desconto_percentual": null,
+   "preco": "R$239,20",
+   "desconto_percentual": 20,
    "prioridade": 0,
    "adicionado_em": "2024-12-15"
   },
@@ -4477,8 +4469,8 @@
   {
    "appid": 2681030,
    "nome": "Outbound",
-   "preco": "R$73,99",
-   "desconto_percentual": null,
+   "preco": "R$51,79",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2025-04-12"
   },
@@ -4493,32 +4485,32 @@
   {
    "appid": 2682380,
    "nome": "Extinction Day",
-   "preco": "R$24,24",
-   "desconto_percentual": 50,
+   "preco": "R$48,49",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-01-26"
   },
   {
    "appid": 2686630,
    "nome": "Voyagers of Nera",
-   "preco": "R$88,99",
-   "desconto_percentual": null,
+   "preco": "R$53,39",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2025-09-16"
   },
   {
    "appid": 2692400,
    "nome": "Wartales - Expansion: Pirates of Belerion",
-   "preco": "R$73,99",
-   "desconto_percentual": null,
+   "preco": "R$51,79",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2026-09-12"
   },
   {
    "appid": 2694420,
    "nome": "KILL KNIGHT",
-   "preco": "R$46,99",
-   "desconto_percentual": null,
+   "preco": "R$23,49",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2024-04-14"
   },
@@ -4605,8 +4597,8 @@
   {
    "appid": 2719750,
    "nome": "Star Birds",
-   "preco": "R$53,99",
-   "desconto_percentual": null,
+   "preco": "R$37,79",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2024-07-06"
   },
@@ -4645,24 +4637,24 @@
   {
    "appid": 2738230,
    "nome": "The House of Tesla: Definitive Edition",
-   "preco": "R$89,00",
-   "desconto_percentual": null,
+   "preco": "R$81,13",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2025-09-28"
   },
   {
    "appid": 2748340,
    "nome": "Goblin Cleanup",
-   "preco": "R$69,99",
-   "desconto_percentual": null,
+   "preco": "R$46,79",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2024-06-09"
   },
   {
    "appid": 2751000,
    "nome": "Prince of Persia The Lost Crown",
-   "preco": "R$149,99",
-   "desconto_percentual": null,
+   "preco": "R$59,99",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2024-08-19"
   },
@@ -4693,8 +4685,8 @@
   {
    "appid": 2760560,
    "nome": "Cthulhu: The Cosmic Abyss",
-   "preco": "R$137,15",
-   "desconto_percentual": 42,
+   "preco": "R$139,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-03-07"
   },
@@ -4789,8 +4781,8 @@
   {
    "appid": 2821610,
    "nome": "Echoes of the End: Enhanced Edition",
-   "preco": "R$39,80",
-   "desconto_percentual": 80,
+   "preco": "R$199,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-08-24"
   },
@@ -4837,8 +4829,8 @@
   {
    "appid": 2852190,
    "nome": "Monster Hunter Stories 3: Twisted Reflection",
-   "preco": "R$299,00",
-   "desconto_percentual": null,
+   "preco": "R$164,45",
+   "desconto_percentual": 45,
    "prioridade": 0,
    "adicionado_em": "2026-06-23"
   },
@@ -4861,8 +4853,8 @@
   {
    "appid": 2863640,
    "nome": "The Midnight Walk",
-   "preco": "R$88,99",
-   "desconto_percentual": null,
+   "preco": "R$40,04",
+   "desconto_percentual": 55,
    "prioridade": 0,
    "adicionado_em": "2025-05-19"
   },
@@ -4981,8 +4973,8 @@
   {
    "appid": 2934220,
    "nome": "Monsters are Coming!",
-   "preco": "R$29,99",
-   "desconto_percentual": null,
+   "preco": "R$17,99",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2025-06-13"
   },
@@ -5021,8 +5013,8 @@
   {
    "appid": 2958130,
    "nome": "Jurassic World Evolution 3",
-   "preco": "R$171,60",
-   "desconto_percentual": 40,
+   "preco": "R$113,00",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2025-10-08"
   },
@@ -5197,8 +5189,8 @@
   {
    "appid": 3090810,
    "nome": "Truckful",
-   "preco": "R$53,99",
-   "desconto_percentual": null,
+   "preco": "R$40,49",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2026-02-07"
   },
@@ -5277,8 +5269,8 @@
   {
    "appid": 3167020,
    "nome": "Escape from Duckov 逃离鸭科夫",
-   "preco": "R$51,80",
-   "desconto_percentual": 25,
+   "preco": "R$69,07",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-10-28"
   },
@@ -5429,8 +5421,8 @@
   {
    "appid": 3276050,
    "nome": "SpaceCraft",
-   "preco": "R$83,99",
-   "desconto_percentual": null,
+   "preco": "R$55,43",
+   "desconto_percentual": 34,
    "prioridade": 0,
    "adicionado_em": "2024-12-20"
   },
@@ -5517,8 +5509,8 @@
   {
    "appid": 3335020,
    "nome": "Wartales - Expansion: The Skelmar Invasion",
-   "preco": "R$73,99",
-   "desconto_percentual": null,
+   "preco": "R$55,49",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2026-09-12"
   },
@@ -5717,8 +5709,8 @@
   {
    "appid": 3559560,
    "nome": "Wartales - Contract: The Beast Hunt",
-   "preco": "R$45,99",
-   "desconto_percentual": null,
+   "preco": "R$34,49",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2026-09-22"
   },
@@ -5837,8 +5829,8 @@
   {
    "appid": 3669570,
    "nome": "Alchemy Factory",
-   "preco": "R$52,24",
-   "desconto_percentual": null,
+   "preco": "R$41,79",
+   "desconto_percentual": 20,
    "prioridade": 0,
    "adicionado_em": "2025-10-16"
   },
@@ -5917,8 +5909,8 @@
   {
    "appid": 3764200,
    "nome": "Resident Evil Requiem",
-   "preco": "R$299,00",
-   "desconto_percentual": null,
+   "preco": "R$170,43",
+   "desconto_percentual": 43,
    "prioridade": 0,
    "adicionado_em": "2026-04-12"
   },
@@ -6021,8 +6013,8 @@
   {
    "appid": 3846120,
    "nome": "MineMogul",
-   "preco": "R$43,70",
-   "desconto_percentual": null,
+   "preco": "R$34,96",
+   "desconto_percentual": 20,
    "prioridade": 0,
    "adicionado_em": "2026-01-19"
   },
@@ -6037,8 +6029,8 @@
   {
    "appid": 3899740,
    "nome": "Wartales - Contract: The Fief",
-   "preco": "R$45,99",
-   "desconto_percentual": null,
+   "preco": "R$34,49",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2026-09-22"
   },
@@ -6181,8 +6173,8 @@
   {
    "appid": 4165520,
    "nome": "Wartales - Expansion: The Curse of Rigel",
-   "preco": "R$73,99",
-   "desconto_percentual": null,
+   "preco": "R$59,19",
+   "desconto_percentual": 20,
    "prioridade": 0,
    "adicionado_em": "2026-09-12"
   },
@@ -6301,8 +6293,8 @@
   {
    "appid": 4490120,
    "nome": "Wartales - Contract: Fires in the Capital",
-   "preco": "R$45,99",
-   "desconto_percentual": null,
+   "preco": "R$36,79",
+   "desconto_percentual": 20,
    "prioridade": 0,
    "adicionado_em": "2026-09-12"
   },

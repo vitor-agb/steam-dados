@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-03T10:49:30+00:00",
- "total": 257,
+ "atualizado_em": "2026-12-04T17:32:18+00:00",
+ "total": 258,
  "dados": [
   {
    "appid": 1473350,
@@ -481,6 +481,13 @@
   {
    "appid": 249050,
    "nome": "Dungeon of the ENDLESS™",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1366540,
+   "nome": "Dyson Sphere Program",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1238,7 +1245,7 @@
    "appid": 391220,
    "nome": "Rise of the Tomb Raider",
    "horas": 28.3,
-   "horas_ultimas_2_semanas": 26.1,
+   "horas_ultimas_2_semanas": 23.7,
    "ultima_vez_jogado": "2026-11-28"
   },
   {
@@ -1258,9 +1265,9 @@
   {
    "appid": 526870,
    "nome": "Satisfactory",
-   "horas": 577.7,
-   "horas_ultimas_2_semanas": 5.9,
-   "ultima_vez_jogado": "2026-12-02"
+   "horas": 578.1,
+   "horas_ultimas_2_semanas": 6.3,
+   "ultima_vez_jogado": "2026-12-03"
   },
   {
    "appid": 813540,
@@ -1286,9 +1293,9 @@
   {
    "appid": 750920,
    "nome": "Shadow of the Tomb Raider",
-   "horas": 5.0,
-   "horas_ultimas_2_semanas": 5.0,
-   "ultima_vez_jogado": "2026-12-03"
+   "horas": 5.7,
+   "horas_ultimas_2_semanas": 5.7,
+   "ultima_vez_jogado": "2026-12-04"
   },
   {
    "appid": 418240,
@@ -1700,14 +1707,14 @@
    "appid": 1611910,
    "nome": "Warhammer 40,000: Chaos Gate - Daemonhunters",
    "horas": 9.1,
-   "horas_ultimas_2_semanas": 0.8,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-11-20"
   },
   {
    "appid": 1361210,
    "nome": "Warhammer 40,000: Darktide",
    "horas": 9.8,
-   "horas_ultimas_2_semanas": 0.6,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-11-20"
   },
   {
