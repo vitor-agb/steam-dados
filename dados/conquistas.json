@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-04T17:33:42+00:00",
- "total": 132,
+ "atualizado_em": "2026-12-05T17:37:50+00:00",
+ "total": 133,
  "dados": [
   {
    "appid": 1473350,
@@ -211,6 +211,13 @@
    "conquistas_feitas": 31,
    "conquistas_total": 60,
    "percentual": 51.7
+  },
+  {
+   "appid": 1366540,
+   "nome": "Dyson Sphere Program",
+   "conquistas_feitas": 0,
+   "conquistas_total": 128,
+   "percentual": 0.0
   },
   {
    "appid": 1203620,
@@ -649,9 +656,9 @@
   {
    "appid": 750920,
    "nome": "Shadow of the Tomb Raider",
-   "conquistas_feitas": 8,
+   "conquistas_feitas": 15,
    "conquistas_total": 99,
-   "percentual": 8.1
+   "percentual": 15.2
   },
   {
    "appid": 2162800,
@@ -901,9 +908,9 @@
   {
    "appid": 3669620,
    "nome": "Warhammer Survivors",
-   "conquistas_feitas": 3,
+   "conquistas_feitas": 7,
    "conquistas_total": 51,
-   "percentual": 5.9
+   "percentual": 13.7
   },
   {
    "appid": 1527950,

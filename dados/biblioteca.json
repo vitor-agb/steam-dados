@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T17:32:18+00:00",
+ "atualizado_em": "2026-12-05T17:36:43+00:00",
  "total": 258,
  "dados": [
   {
@@ -488,9 +488,9 @@
   {
    "appid": 1366540,
    "nome": "Dyson Sphere Program",
-   "horas": 0.0,
-   "horas_ultimas_2_semanas": 0.0,
-   "ultima_vez_jogado": null
+   "horas": 0.1,
+   "horas_ultimas_2_semanas": 0.1,
+   "ultima_vez_jogado": "2026-12-05"
   },
   {
    "appid": 289130,
@@ -1245,7 +1245,7 @@
    "appid": 391220,
    "nome": "Rise of the Tomb Raider",
    "horas": 28.3,
-   "horas_ultimas_2_semanas": 23.7,
+   "horas_ultimas_2_semanas": 21.2,
    "ultima_vez_jogado": "2026-11-28"
   },
   {
@@ -1266,7 +1266,7 @@
    "appid": 526870,
    "nome": "Satisfactory",
    "horas": 578.1,
-   "horas_ultimas_2_semanas": 6.3,
+   "horas_ultimas_2_semanas": 5.9,
    "ultima_vez_jogado": "2026-12-03"
   },
   {
@@ -1293,9 +1293,9 @@
   {
    "appid": 750920,
    "nome": "Shadow of the Tomb Raider",
-   "horas": 5.7,
-   "horas_ultimas_2_semanas": 5.7,
-   "ultima_vez_jogado": "2026-12-04"
+   "horas": 8.0,
+   "horas_ultimas_2_semanas": 8.0,
+   "ultima_vez_jogado": "2026-12-05"
   },
   {
    "appid": 418240,
@@ -1741,9 +1741,9 @@
   {
    "appid": 3669620,
    "nome": "Warhammer Survivors",
-   "horas": 4.6,
-   "horas_ultimas_2_semanas": 1.4,
-   "ultima_vez_jogado": "2026-12-01"
+   "horas": 5.5,
+   "horas_ultimas_2_semanas": 2.4,
+   "ultima_vez_jogado": "2026-12-05"
   },
   {
    "appid": 552500,
