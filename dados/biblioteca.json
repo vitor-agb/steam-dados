@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T22:16:56+00:00",
+ "atualizado_em": "2026-12-08T21:00:08+00:00",
  "total": 258,
  "dados": [
   {
@@ -957,9 +957,9 @@
   {
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
-   "horas": 29.7,
-   "horas_ultimas_2_semanas": 29.7,
-   "ultima_vez_jogado": "2026-12-07"
+   "horas": 39.5,
+   "horas_ultimas_2_semanas": 39.5,
+   "ultima_vez_jogado": "2026-12-08"
   },
   {
    "appid": 43160,
@@ -1245,7 +1245,7 @@
    "appid": 391220,
    "nome": "Rise of the Tomb Raider",
    "horas": 28.3,
-   "horas_ultimas_2_semanas": 16.8,
+   "horas_ultimas_2_semanas": 10.0,
    "ultima_vez_jogado": "2026-11-28"
   },
   {
@@ -1266,7 +1266,7 @@
    "appid": 526870,
    "nome": "Satisfactory",
    "horas": 578.7,
-   "horas_ultimas_2_semanas": 6.2,
+   "horas_ultimas_2_semanas": 5.5,
    "ultima_vez_jogado": "2026-12-06"
   },
   {
@@ -1741,8 +1741,8 @@
   {
    "appid": 3669620,
    "nome": "Warhammer Survivors",
-   "horas": 7.5,
-   "horas_ultimas_2_semanas": 4.4,
+   "horas": 8.3,
+   "horas_ultimas_2_semanas": 5.2,
    "ultima_vez_jogado": "2026-12-07"
   },
   {
