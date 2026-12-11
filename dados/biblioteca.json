@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T23:46:00+00:00",
+ "atualizado_em": "2026-12-11T02:10:48+00:00",
  "total": 258,
  "dados": [
   {
@@ -144,21 +144,21 @@
   },
   {
    "appid": 409720,
-   "nome": "BioShock 2 Remastered",
+   "nome": "BioShock 2: Legacy Edition",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
   },
   {
    "appid": 8870,
-   "nome": "BioShock Infinite",
+   "nome": "BioShock Infinite: Legacy Edition",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
   },
   {
    "appid": 409710,
-   "nome": "BioShock Remastered",
+   "nome": "BioShock: Legacy Edition",
    "horas": 0.4,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2023-09-28"
@@ -957,9 +957,9 @@
   {
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
-   "horas": 42.0,
-   "horas_ultimas_2_semanas": 42.0,
-   "ultima_vez_jogado": "2026-12-09"
+   "horas": 44.7,
+   "horas_ultimas_2_semanas": 44.7,
+   "ultima_vez_jogado": "2026-12-11"
   },
   {
    "appid": 43160,
@@ -1245,7 +1245,7 @@
    "appid": 391220,
    "nome": "Rise of the Tomb Raider",
    "horas": 28.3,
-   "horas_ultimas_2_semanas": 8.3,
+   "horas_ultimas_2_semanas": 5.7,
    "ultima_vez_jogado": "2026-11-28"
   },
   {

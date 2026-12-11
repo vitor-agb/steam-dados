@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T23:46:20+00:00",
+ "atualizado_em": "2026-12-11T02:11:09+00:00",
  "total": 795,
  "dados": [
   {
@@ -45,8 +45,8 @@
   {
    "appid": 261550,
    "nome": "Mount & Blade II: Bannerlord",
-   "preco": "R$199,99",
-   "desconto_percentual": null,
+   "preco": "R$79,99",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2025-11-13"
   },
@@ -61,8 +61,8 @@
   {
    "appid": 292030,
    "nome": "The Witcher 3: Wild Hunt — Remastered",
-   "preco": "R$63,99",
-   "desconto_percentual": 60,
+   "preco": "R$159,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-08-27"
   },
@@ -133,8 +133,8 @@
   {
    "appid": 424840,
    "nome": "Little Nightmares",
-   "preco": "R$84,90",
-   "desconto_percentual": null,
+   "preco": "R$32,62",
+   "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2024-08-26"
   },
@@ -229,8 +229,8 @@
   {
    "appid": 589360,
    "nome": "Ni no Kuni™ II: Revenant Kingdom",
-   "preco": "R$257,90",
-   "desconto_percentual": null,
+   "preco": "R$41,26",
+   "desconto_percentual": 84,
    "prioridade": 0,
    "adicionado_em": "2026-02-07"
   },
@@ -365,8 +365,8 @@
   {
    "appid": 798460,
    "nome": "Ni no Kuni Wrath of the White Witch™ Remastered",
-   "preco": "R$214,90",
-   "desconto_percentual": null,
+   "preco": "R$30,08",
+   "desconto_percentual": 86,
    "prioridade": 0,
    "adicionado_em": "2026-10-13"
   },
@@ -413,8 +413,8 @@
   {
    "appid": 860510,
    "nome": "Little Nightmares II",
-   "preco": "R$127,45",
-   "desconto_percentual": null,
+   "preco": "R$42,05",
+   "desconto_percentual": 67,
    "prioridade": 0,
    "adicionado_em": "2023-04-15"
   },
@@ -557,8 +557,8 @@
   {
    "appid": 986130,
    "nome": "Shadows of Doubt",
-   "preco": "R$36,99",
-   "desconto_percentual": 50,
+   "preco": "R$73,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-04-14"
   },
@@ -597,8 +597,8 @@
   {
    "appid": 1013140,
    "nome": "Outcast - A New Beginning",
-   "preco": "R$100,75",
-   "desconto_percentual": 18,
+   "preco": "R$26,99",
+   "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2023-08-10"
   },
@@ -805,16 +805,16 @@
   {
    "appid": 1159690,
    "nome": "Voidtrain",
-   "preco": "R$44,49",
-   "desconto_percentual": 50,
+   "preco": "R$88,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-05-07"
   },
   {
    "appid": 1164940,
    "nome": "Trepang2",
-   "preco": "R$21,80",
-   "desconto_percentual": 80,
+   "preco": "R$100,35",
+   "desconto_percentual": 17,
    "prioridade": 0,
    "adicionado_em": "2023-12-31"
   },
@@ -829,8 +829,8 @@
   {
    "appid": 1172710,
    "nome": "Dune: Awakening",
-   "preco": "R$80,55",
-   "desconto_percentual": 50,
+   "preco": "R$161,10",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-08-20"
   },
@@ -869,8 +869,8 @@
   {
    "appid": 1203190,
    "nome": "Wreckfest 2",
-   "preco": "R$101,99",
-   "desconto_percentual": null,
+   "preco": "R$71,39",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2025-03-23"
   },
@@ -981,8 +981,8 @@
   {
    "appid": 1266700,
    "nome": "Destroy All Humans! 2 - Reprobed",
-   "preco": "R$75,00",
-   "desconto_percentual": null,
+   "preco": "R$18,75",
+   "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2023-08-10"
   },
@@ -1077,8 +1077,8 @@
   {
    "appid": 1297900,
    "nome": "Gothic 1 Remake",
-   "preco": "R$179,99",
-   "desconto_percentual": null,
+   "preco": "R$107,99",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2025-03-05"
   },
@@ -1125,8 +1125,8 @@
   {
    "appid": 1310410,
    "nome": "Alone in the Dark",
-   "preco": "R$107,99",
-   "desconto_percentual": null,
+   "preco": "R$26,99",
+   "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2024-06-12"
   },
@@ -1309,8 +1309,8 @@
   {
    "appid": 1368130,
    "nome": "Park Beyond",
-   "preco": "R$134,90",
-   "desconto_percentual": null,
+   "preco": "R$44,51",
+   "desconto_percentual": 67,
    "prioridade": 0,
    "adicionado_em": "2023-06-19"
   },
@@ -1357,8 +1357,8 @@
   {
    "appid": 1374490,
    "nome": "RuneScape: Dragonwilds",
-   "preco": "R$103,49",
-   "desconto_percentual": null,
+   "preco": "R$72,44",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2025-06-28"
   },
@@ -1397,8 +1397,8 @@
   {
    "appid": 1392860,
    "nome": "Little Nightmares III",
-   "preco": "R$182,90",
-   "desconto_percentual": null,
+   "preco": "R$91,45",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2024-08-20"
   },
@@ -1461,8 +1461,8 @@
   {
    "appid": 1436700,
    "nome": "Trine 5: A Clockwork Conspiracy",
-   "preco": "R$88,99",
-   "desconto_percentual": null,
+   "preco": "R$29,36",
+   "desconto_percentual": 67,
    "prioridade": 0,
    "adicionado_em": "2023-08-10"
   },
@@ -1557,8 +1557,8 @@
   {
    "appid": 1477940,
    "nome": "Unknown 9: Awakening",
-   "preco": "R$86,90",
-   "desconto_percentual": null,
+   "preco": "R$43,45",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2024-08-20"
   },
@@ -1581,8 +1581,8 @@
   {
    "appid": 1488490,
    "nome": "Nivalis Nights",
-   "preco": "R$86,99",
-   "desconto_percentual": null,
+   "preco": "R$69,59",
+   "desconto_percentual": 20,
    "prioridade": 0,
    "adicionado_em": "2024-10-06"
   },
@@ -1629,8 +1629,8 @@
   {
    "appid": 1522160,
    "nome": "Disney Epic Mickey: Rebrushed",
-   "preco": "R$107,99",
-   "desconto_percentual": null,
+   "preco": "R$35,63",
+   "desconto_percentual": 67,
    "prioridade": 0,
    "adicionado_em": "2024-10-24"
   },
@@ -1877,7 +1877,7 @@
   {
    "appid": 1612770,
    "nome": "Sweet Transit",
-   "preco": "R$29,80",
+   "preco": "R$31,99",
    "desconto_percentual": 80,
    "prioridade": 0,
    "adicionado_em": "2024-10-16"
@@ -2021,8 +2021,8 @@
   {
    "appid": 1671360,
    "nome": "Ereban: Shadow Legacy",
-   "preco": "R$23,99",
-   "desconto_percentual": 60,
+   "preco": "R$59,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-03-28"
   },
@@ -2349,8 +2349,8 @@
   {
    "appid": 1805110,
    "nome": "Solarpunk™",
-   "preco": "R$59,99",
-   "desconto_percentual": null,
+   "preco": "R$44,99",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2023-06-19"
   },
@@ -2485,8 +2485,8 @@
   {
    "appid": 1839950,
    "nome": "Terminator: Dark Fate - Defiance",
-   "preco": "R$107,99",
-   "desconto_percentual": null,
+   "preco": "R$64,79",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2026-10-07"
   },
@@ -2525,8 +2525,8 @@
   {
    "appid": 1859430,
    "nome": "Shadow Labyrinth",
-   "preco": "R$148,50",
-   "desconto_percentual": null,
+   "preco": "R$59,40",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2024-12-15"
   },
@@ -2613,8 +2613,8 @@
   {
    "appid": 1888160,
    "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
-   "preco": "R$257,90",
-   "desconto_percentual": null,
+   "preco": "R$128,95",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2023-07-27"
   },
@@ -2837,8 +2837,8 @@
   {
    "appid": 1979440,
    "nome": "SAND LAND",
-   "preco": "R$242,50",
-   "desconto_percentual": null,
+   "preco": "R$97,00",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2023-07-03"
   },
@@ -2965,8 +2965,8 @@
   {
    "appid": 2026820,
    "nome": "Die in the Dungeon",
-   "preco": "R$19,24",
-   "desconto_percentual": 45,
+   "preco": "R$34,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-03-05"
   },
@@ -3037,8 +3037,8 @@
   {
    "appid": 2059170,
    "nome": "Quasimorph",
-   "preco": "R$51,99",
-   "desconto_percentual": 35,
+   "preco": "R$79,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-12-22"
   },
@@ -3149,7 +3149,7 @@
   {
    "appid": 2104890,
    "nome": "RoadCraft",
-   "preco": "R$143,91",
+   "preco": "R$119,92",
    "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-08-20"
@@ -3165,7 +3165,7 @@
   {
    "appid": 2114740,
    "nome": "Blasphemous 2",
-   "preco": "R$24,52",
+   "preco": "R$34,99",
    "desconto_percentual": 75,
    "prioridade": 0,
    "adicionado_em": "2023-09-08"
@@ -3205,8 +3205,8 @@
   {
    "appid": 2129530,
    "nome": "REANIMAL",
-   "preco": "R$107,99",
-   "desconto_percentual": null,
+   "preco": "R$75,59",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2024-08-20"
   },
@@ -3565,8 +3565,8 @@
   {
    "appid": 2277560,
    "nome": "WUCHANG: Fallen Feathers",
-   "preco": "R$199,00",
-   "desconto_percentual": null,
+   "preco": "R$164,49",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2024-10-24"
   },
@@ -3925,8 +3925,8 @@
   {
    "appid": 2412960,
    "nome": "Breathedge 2",
-   "preco": "R$43,34",
-   "desconto_percentual": 25,
+   "preco": "R$57,79",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-09"
   },
@@ -4061,8 +4061,8 @@
   {
    "appid": 2467880,
    "nome": "Fading Echo",
-   "preco": "R$49,99",
-   "desconto_percentual": null,
+   "preco": "R$24,99",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2026-09-22"
   },
@@ -4085,8 +4085,8 @@
   {
    "appid": 2479650,
    "nome": "SpongeBob SquarePants: Titans of the Tide",
-   "preco": "R$107,99",
-   "desconto_percentual": null,
+   "preco": "R$53,99",
+   "desconto_percentual": 50,
    "prioridade": 0,
    "adicionado_em": "2026-07-04"
   },
@@ -4333,16 +4333,16 @@
   {
    "appid": 2608270,
    "nome": "Intravenous 2",
-   "preco": "R$29,99",
-   "desconto_percentual": 50,
+   "preco": "R$59,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-22"
   },
   {
    "appid": 2617700,
    "nome": "Tinkerlands",
-   "preco": "R$14,62",
-   "desconto_percentual": 35,
+   "preco": "R$22,49",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-09"
   },
@@ -4469,8 +4469,8 @@
   {
    "appid": 2681030,
    "nome": "Outbound",
-   "preco": "R$51,79",
-   "desconto_percentual": 30,
+   "preco": "R$73,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-04-12"
   },
@@ -5141,8 +5141,8 @@
   {
    "appid": 3035570,
    "nome": "Assassin's Creed Mirage",
-   "preco": "R$209,99",
-   "desconto_percentual": null,
+   "preco": "R$62,99",
+   "desconto_percentual": 70,
    "prioridade": 0,
    "adicionado_em": "2024-10-17"
   },
@@ -5245,16 +5245,16 @@
   {
    "appid": 3156770,
    "nome": "Witchfire",
-   "preco": "R$107,99",
-   "desconto_percentual": null,
+   "preco": "R$75,59",
+   "desconto_percentual": 30,
    "prioridade": 0,
    "adicionado_em": "2024-10-02"
   },
   {
    "appid": 3159330,
    "nome": "Assassin’s Creed Shadows",
-   "preco": "R$349,99",
-   "desconto_percentual": null,
+   "preco": "R$139,99",
+   "desconto_percentual": 60,
    "prioridade": 0,
    "adicionado_em": "2024-12-20"
   },
@@ -5357,7 +5357,7 @@
   {
    "appid": 3230960,
    "nome": "EXODUS",
-   "preco": null,
+   "preco": "R$299,00",
    "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-12-13"
@@ -5389,8 +5389,8 @@
   {
    "appid": 3267900,
    "nome": "Click and Conquer",
-   "preco": "R$12,49",
-   "desconto_percentual": null,
+   "preco": "R$9,36",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2025-06-30"
   },
@@ -5837,8 +5837,8 @@
   {
    "appid": 3669870,
    "nome": "CONTROL Resonant",
-   "preco": "R$220,48",
-   "desconto_percentual": 26,
+   "preco": "R$179,08",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2025-12-13"
   },
@@ -5893,16 +5893,16 @@
   {
    "appid": 3751260,
    "nome": "The Blood of Dawnwalker",
-   "preco": "R$303,50",
-   "desconto_percentual": null,
+   "preco": "R$277,52",
+   "desconto_percentual": 20,
    "prioridade": 0,
    "adicionado_em": "2026-09-05"
   },
   {
    "appid": 3751950,
    "nome": "Assassin's Creed Black Flag Resynced",
-   "preco": "R$299,99",
-   "desconto_percentual": null,
+   "preco": "R$224,99",
+   "desconto_percentual": 25,
    "prioridade": 0,
    "adicionado_em": "2026-06-07"
   },
@@ -6077,8 +6077,8 @@
   {
    "appid": 3949040,
    "nome": "RV There Yet?",
-   "preco": "R$26,49",
-   "desconto_percentual": null,
+   "preco": "R$15,89",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2026-02-07"
   },
