@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-11T02:11:58+00:00",
- "total": 133,
+ "atualizado_em": "2026-12-12T02:00:39+00:00",
+ "total": 134,
  "dados": [
   {
    "appid": 1473350,
@@ -547,6 +547,13 @@
    "conquistas_feitas": 11,
    "conquistas_total": 75,
    "percentual": 14.7
+  },
+  {
+   "appid": 2694490,
+   "nome": "Path of Exile 2",
+   "conquistas_feitas": 0,
+   "conquistas_total": 25,
+   "percentual": 0.0
   },
   {
    "appid": 3527290,
