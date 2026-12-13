@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-12T01:59:09+00:00",
- "total": 258,
+ "atualizado_em": "2026-12-13T00:43:28+00:00",
+ "total": 262,
  "dados": [
   {
    "appid": 1473350,
@@ -82,6 +82,13 @@
   {
    "appid": 1720090,
    "nome": "Aspire: Ina's Tale",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2208920,
+   "nome": "Assassin's Creed Valhalla",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -229,6 +236,13 @@
   {
    "appid": 914710,
    "nome": "Cat Quest II",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1229240,
+   "nome": "Chained Echoes",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -957,9 +971,9 @@
   {
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
-   "horas": 44.7,
-   "horas_ultimas_2_semanas": 44.7,
-   "ultima_vez_jogado": "2026-12-11"
+   "horas": 50.9,
+   "horas_ultimas_2_semanas": 49.6,
+   "ultima_vez_jogado": "2026-12-13"
   },
   {
    "appid": 43160,
@@ -1200,6 +1214,13 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 1355090,
+   "nome": "RAILGRADE",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1282100,
    "nome": "Remnant II",
    "horas": 12.4,
@@ -1245,7 +1266,7 @@
    "appid": 391220,
    "nome": "Rise of the Tomb Raider",
    "horas": 28.3,
-   "horas_ultimas_2_semanas": 5.4,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-11-28"
   },
   {
@@ -1363,6 +1384,13 @@
   {
    "appid": 700100,
    "nome": "Spooky Station",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 996580,
+   "nome": "Spyro™ Reignited Trilogy",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1728,7 +1756,7 @@
    "appid": 2186680,
    "nome": "Warhammer 40,000: Rogue Trader",
    "horas": 2.5,
-   "horas_ultimas_2_semanas": 2.5,
+   "horas_ultimas_2_semanas": 1.9,
    "ultima_vez_jogado": "2026-11-29"
   },
   {
@@ -1742,7 +1770,7 @@
    "appid": 3669620,
    "nome": "Warhammer Survivors",
    "horas": 8.3,
-   "horas_ultimas_2_semanas": 5.2,
+   "horas_ultimas_2_semanas": 4.9,
    "ultima_vez_jogado": "2026-12-07"
   },
   {
