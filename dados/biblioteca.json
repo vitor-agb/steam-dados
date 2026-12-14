@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T00:43:28+00:00",
+ "atualizado_em": "2026-12-14T00:18:49+00:00",
  "total": 262,
  "dados": [
   {
@@ -971,8 +971,8 @@
   {
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
-   "horas": 50.9,
-   "horas_ultimas_2_semanas": 49.6,
+   "horas": 54.5,
+   "horas_ultimas_2_semanas": 51.9,
    "ultima_vez_jogado": "2026-12-13"
   },
   {
@@ -1287,7 +1287,7 @@
    "appid": 526870,
    "nome": "Satisfactory",
    "horas": 578.7,
-   "horas_ultimas_2_semanas": 5.5,
+   "horas_ultimas_2_semanas": 3.9,
    "ultima_vez_jogado": "2026-12-06"
   },
   {
@@ -1756,7 +1756,7 @@
    "appid": 2186680,
    "nome": "Warhammer 40,000: Rogue Trader",
    "horas": 2.5,
-   "horas_ultimas_2_semanas": 1.9,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-11-29"
   },
   {
@@ -1770,7 +1770,7 @@
    "appid": 3669620,
    "nome": "Warhammer Survivors",
    "horas": 8.3,
-   "horas_ultimas_2_semanas": 4.9,
+   "horas_ultimas_2_semanas": 4.4,
    "ultima_vez_jogado": "2026-12-07"
   },
   {
