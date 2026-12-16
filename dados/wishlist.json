@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T04:00:04+00:00",
+ "atualizado_em": "2026-12-16T19:13:18+00:00",
  "total": 802,
  "dados": [
   {
@@ -69,8 +69,8 @@
   {
    "appid": 312520,
    "nome": "Rain World",
-   "preco": "R$29,96",
-   "desconto_percentual": 55,
+   "preco": "R$66,59",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -437,8 +437,8 @@
   {
    "appid": 867210,
    "nome": "Songs of Conquest",
-   "preco": "R$29,07",
-   "desconto_percentual": 75,
+   "preco": "R$116,29",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-01-18"
   },
@@ -1373,8 +1373,8 @@
   {
    "appid": 1386900,
    "nome": "Observer: System Redux",
-   "preco": "R$11,59",
-   "desconto_percentual": 80,
+   "preco": "R$57,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-05-06"
   },
@@ -1669,7 +1669,7 @@
   {
    "appid": 1545560,
    "nome": "Shadow Gambit: The Cursed Crew",
-   "preco": "R$54,97",
+   "preco": "R$38,50",
    "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
@@ -1709,8 +1709,8 @@
   {
    "appid": 1574820,
    "nome": "Until Then",
-   "preco": "R$17,99",
-   "desconto_percentual": 70,
+   "preco": "R$59,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-03-07"
   },
@@ -2213,8 +2213,8 @@
   {
    "appid": 1755830,
    "nome": "Astrea: Six-Sided Oracles",
-   "preco": "R$35,99",
-   "desconto_percentual": 40,
+   "preco": "R$59,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-12-22"
   },
@@ -2661,8 +2661,8 @@
   {
    "appid": 1926520,
    "nome": "Ambulance Life: A Paramedic Simulator",
-   "preco": "R$27,49",
-   "desconto_percentual": 75,
+   "preco": "R$109,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-12-24"
   },
@@ -2701,8 +2701,8 @@
   {
    "appid": 1933390,
    "nome": "Rain World: Downpour",
-   "preco": "R$29,24",
-   "desconto_percentual": 35,
+   "preco": "R$44,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -3245,8 +3245,8 @@
   {
    "appid": 2154070,
    "nome": "INDUSTRIA 2",
-   "preco": "R$48,09",
-   "desconto_percentual": 35,
+   "preco": "R$73,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-03-23"
   },
@@ -3533,8 +3533,8 @@
   {
    "appid": 2272900,
    "nome": "Mirthwood",
-   "preco": "R$51,79",
-   "desconto_percentual": 30,
+   "preco": "R$73,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-11-08"
   },
@@ -4053,8 +4053,8 @@
   {
    "appid": 2467880,
    "nome": "Fading Echo",
-   "preco": "R$24,99",
-   "desconto_percentual": 50,
+   "preco": "R$49,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-09-22"
   },
@@ -4197,8 +4197,8 @@
   {
    "appid": 2537470,
    "nome": "Vultures - Scavengers of Death",
-   "preco": "R$42,46",
-   "desconto_percentual": 12,
+   "preco": "R$42,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-06-09"
   },
@@ -4373,8 +4373,8 @@
   {
    "appid": 2637990,
    "nome": "Duck Detective: The Secret Salami",
-   "preco": "R$16,49",
-   "desconto_percentual": 50,
+   "preco": "R$32,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-06-09"
   },
@@ -4669,8 +4669,8 @@
   {
    "appid": 2753900,
    "nome": "The King is Watching",
-   "preco": "R$19,99",
-   "desconto_percentual": 50,
+   "preco": "R$39,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-07-19"
   },
@@ -4693,8 +4693,8 @@
   {
    "appid": 2760560,
    "nome": "Cthulhu: The Cosmic Abyss",
-   "preco": "R$53,99",
-   "desconto_percentual": 70,
+   "preco": "R$139,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-03-07"
   },
@@ -4781,8 +4781,8 @@
   {
    "appid": 2820820,
    "nome": "Jotunnslayer: Hordes of Hel",
-   "preco": "R$44,86",
-   "desconto_percentual": 26,
+   "preco": "R$46,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-01-28"
   },
@@ -5029,8 +5029,8 @@
   {
    "appid": 2958970,
    "nome": "The Thing: Remastered",
-   "preco": "R$40,04",
-   "desconto_percentual": 55,
+   "preco": "R$88,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-06-09"
   },
@@ -5461,8 +5461,8 @@
   {
    "appid": 3290690,
    "nome": "Styx: Blades of Greed",
-   "preco": "R$48,99",
-   "desconto_percentual": 65,
+   "preco": "R$139,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-03-07"
   },
@@ -5565,8 +5565,8 @@
   {
    "appid": 3393280,
    "nome": "Anime Shop Simulator ✨",
-   "preco": "R$30,00",
-   "desconto_percentual": 25,
+   "preco": "R$40,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-09-11"
   },
@@ -5781,8 +5781,8 @@
   {
    "appid": 3594760,
    "nome": "Pacific Drive: Whispers in the Woods",
-   "preco": "R$22,50",
-   "desconto_percentual": 50,
+   "preco": "R$45,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-10-23"
   },
@@ -5869,8 +5869,8 @@
   {
    "appid": 3679930,
    "nome": "Factory Planner",
-   "preco": "R$26,41",
-   "desconto_percentual": 38,
+   "preco": "R$26,49",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-08-23"
   },
@@ -5933,8 +5933,8 @@
   {
    "appid": 3768760,
    "nome": "007 First Light",
-   "preco": "R$169,95",
-   "desconto_percentual": 50,
+   "preco": "R$299,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-06-13"
   },
