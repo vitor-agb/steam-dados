@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T19:13:18+00:00",
+ "atualizado_em": "2026-12-17T15:29:37+00:00",
  "total": 802,
  "dados": [
   {
@@ -141,8 +141,8 @@
   {
    "appid": 428660,
    "nome": "Deliver Us The Moon",
-   "preco": "R$8,54",
-   "desconto_percentual": 82,
+   "preco": "R$47,49",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-16"
   },
@@ -1085,16 +1085,16 @@
   {
    "appid": 1299690,
    "nome": "Gori: Cuddly Carnage",
-   "preco": "R$20,18",
-   "desconto_percentual": 69,
+   "preco": "R$54,07",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
   {
    "appid": 1306630,
    "nome": "Lost Ruins",
-   "preco": "R$23,99",
-   "desconto_percentual": 60,
+   "preco": "R$59,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -1485,8 +1485,8 @@
   {
    "appid": 1458300,
    "nome": "The Gap",
-   "preco": "R$11,99",
-   "desconto_percentual": 80,
+   "preco": "R$58,21",
+   "desconto_percentual": 40,
    "prioridade": 0,
    "adicionado_em": "2023-06-22"
   },
@@ -1885,7 +1885,7 @@
   {
    "appid": 1631270,
    "nome": "StarRupture",
-   "preco": "R$57,19",
+   "preco": "R$71,99",
    "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-01-15"
@@ -2437,8 +2437,8 @@
   {
    "appid": 1824580,
    "nome": "Dungeon Drafters",
-   "preco": "R$36,99",
-   "desconto_percentual": 50,
+   "preco": "R$73,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-06-09"
   },
@@ -3173,7 +3173,7 @@
   {
    "appid": 2124490,
    "nome": "SILENT HILL 2",
-   "preco": "R$349,90",
+   "preco": "R$285,36",
    "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-06"
@@ -4645,8 +4645,8 @@
   {
    "appid": 2738230,
    "nome": "The House of Tesla: Definitive Edition",
-   "preco": "R$81,13",
-   "desconto_percentual": 25,
+   "preco": "R$89,00",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2025-09-28"
   },
@@ -5253,8 +5253,8 @@
   {
    "appid": 3156770,
    "nome": "Witchfire",
-   "preco": "R$75,59",
-   "desconto_percentual": 30,
+   "preco": "R$107,99",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2024-10-02"
   },
@@ -5341,7 +5341,7 @@
   {
    "appid": 3218350,
    "nome": "Melvor Idle 2: A RuneScape Adventure",
-   "preco": "R$48,49",
+   "preco": "R$43,64",
    "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-10-20"
@@ -6141,8 +6141,8 @@
   {
    "appid": 4026250,
    "nome": "Project P.I.T.T.",
-   "preco": "R$32,70",
-   "desconto_percentual": 25,
+   "preco": "R$37,49",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-08-16"
   },
