@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-18T15:29:37+00:00",
- "total": 262,
+ "atualizado_em": "2026-12-19T14:48:26+00:00",
+ "total": 268,
  "dados": [
   {
    "appid": 1473350,
@@ -101,6 +101,13 @@
    "ultima_vez_jogado": "2026-02-16"
   },
   {
+   "appid": 801800,
+   "nome": "Atomfall",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 668580,
    "nome": "Atomic Heart",
    "horas": 0.0,
@@ -137,7 +144,7 @@
   },
   {
    "appid": 7670,
-   "nome": "BioShock",
+   "nome": "BioShock (2007)",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -151,21 +158,21 @@
   },
   {
    "appid": 409720,
-   "nome": "BioShock 2: Legacy Edition",
+   "nome": "BioShock 2 Remastered",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
   },
   {
    "appid": 8870,
-   "nome": "BioShock Infinite: Legacy Edition",
+   "nome": "BioShock Infinite",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
   },
   {
    "appid": 409710,
-   "nome": "BioShock: Legacy Edition",
+   "nome": "BioShock Remastered",
    "horas": 0.4,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2023-09-28"
@@ -255,6 +262,13 @@
    "ultima_vez_jogado": "2026-09-18"
   },
   {
+   "appid": 1153640,
+   "nome": "Chorus",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1273400,
    "nome": "Construction Simulator",
    "horas": 1.0,
@@ -264,6 +278,13 @@
   {
    "appid": 2881650,
    "nome": "Content Warning",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 870780,
+   "nome": "Control Ultimate Edition",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -503,7 +524,7 @@
    "appid": 1366540,
    "nome": "Dyson Sphere Program",
    "horas": 0.1,
-   "horas_ultimas_2_semanas": 0.1,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-12-05"
   },
   {
@@ -971,13 +992,20 @@
   {
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
-   "horas": 70.2,
-   "horas_ultimas_2_semanas": 62.4,
-   "ultima_vez_jogado": "2026-12-17"
+   "horas": 71.2,
+   "horas_ultimas_2_semanas": 63.5,
+   "ultima_vez_jogado": "2026-12-18"
   },
   {
    "appid": 43160,
    "nome": "Metro: Last Light Complete Edition",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 3846120,
+   "nome": "MineMogul",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1314,9 +1342,9 @@
   {
    "appid": 750920,
    "nome": "Shadow of the Tomb Raider",
-   "horas": 8.9,
-   "horas_ultimas_2_semanas": 3.2,
-   "ultima_vez_jogado": "2026-12-05"
+   "horas": 10.5,
+   "horas_ultimas_2_semanas": 2.5,
+   "ultima_vez_jogado": "2026-12-19"
   },
   {
    "appid": 418240,
@@ -1489,6 +1517,13 @@
   {
    "appid": 482400,
    "nome": "System Shock",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1466060,
+   "nome": "Tainted Grail: The Fall of Avalon",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1697,6 +1732,13 @@
    "ultima_vez_jogado": "2026-10-14"
   },
   {
+   "appid": 5711280,
+   "nome": "Vampire Party",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1794680,
    "nome": "Vampire Survivors",
    "horas": 93.6,
@@ -1770,7 +1812,7 @@
    "appid": 3669620,
    "nome": "Warhammer Survivors",
    "horas": 8.6,
-   "horas_ultimas_2_semanas": 4.0,
+   "horas_ultimas_2_semanas": 3.0,
    "ultima_vez_jogado": "2026-12-15"
   },
   {
