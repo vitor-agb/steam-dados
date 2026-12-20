@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T14:48:26+00:00",
+ "atualizado_em": "2026-12-20T14:57:20+00:00",
  "total": 268,
  "dados": [
   {
@@ -993,7 +993,7 @@
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
    "horas": 71.2,
-   "horas_ultimas_2_semanas": 63.5,
+   "horas_ultimas_2_semanas": 58.6,
    "ultima_vez_jogado": "2026-12-18"
   },
   {
@@ -1006,9 +1006,9 @@
   {
    "appid": 3846120,
    "nome": "MineMogul",
-   "horas": 0.0,
-   "horas_ultimas_2_semanas": 0.0,
-   "ultima_vez_jogado": null
+   "horas": 1.3,
+   "horas_ultimas_2_semanas": 1.3,
+   "ultima_vez_jogado": "2026-12-20"
   },
   {
    "appid": 481870,
@@ -1315,7 +1315,7 @@
    "appid": 526870,
    "nome": "Satisfactory",
    "horas": 578.7,
-   "horas_ultimas_2_semanas": 0.7,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-12-06"
   },
   {
@@ -1342,9 +1342,9 @@
   {
    "appid": 750920,
    "nome": "Shadow of the Tomb Raider",
-   "horas": 10.5,
-   "horas_ultimas_2_semanas": 2.5,
-   "ultima_vez_jogado": "2026-12-19"
+   "horas": 15.6,
+   "horas_ultimas_2_semanas": 6.7,
+   "ultima_vez_jogado": "2026-12-20"
   },
   {
    "appid": 418240,
@@ -1812,7 +1812,7 @@
    "appid": 3669620,
    "nome": "Warhammer Survivors",
    "horas": 8.6,
-   "horas_ultimas_2_semanas": 3.0,
+   "horas_ultimas_2_semanas": 1.0,
    "ultima_vez_jogado": "2026-12-15"
   },
   {
