@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-21T18:24:06+00:00",
- "total": 134,
+ "atualizado_em": "2026-12-22T16:20:05+00:00",
+ "total": 135,
  "dados": [
   {
    "appid": 1473350,
@@ -50,6 +50,13 @@
    "conquistas_feitas": 26,
    "conquistas_total": 43,
    "percentual": 60.5
+  },
+  {
+   "appid": 801800,
+   "nome": "Atomfall",
+   "conquistas_feitas": 0,
+   "conquistas_total": 54,
+   "percentual": 0.0
   },
   {
    "appid": 1493640,

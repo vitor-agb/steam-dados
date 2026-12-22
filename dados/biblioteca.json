@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T18:22:56+00:00",
+ "atualizado_em": "2026-12-22T16:18:43+00:00",
  "total": 268,
  "dados": [
   {
@@ -103,9 +103,9 @@
   {
    "appid": 801800,
    "nome": "Atomfall",
-   "horas": 0.0,
-   "horas_ultimas_2_semanas": 0.0,
-   "ultima_vez_jogado": null
+   "horas": 0.2,
+   "horas_ultimas_2_semanas": 0.2,
+   "ultima_vez_jogado": "2026-12-22"
   },
   {
    "appid": 668580,
@@ -993,7 +993,7 @@
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
    "horas": 71.2,
-   "horas_ultimas_2_semanas": 44.0,
+   "horas_ultimas_2_semanas": 35.2,
    "ultima_vez_jogado": "2026-12-18"
   },
   {
@@ -1342,9 +1342,9 @@
   {
    "appid": 750920,
    "nome": "Shadow of the Tomb Raider",
-   "horas": 16.6,
-   "horas_ultimas_2_semanas": 7.7,
-   "ultima_vez_jogado": "2026-12-20"
+   "horas": 16.9,
+   "horas_ultimas_2_semanas": 8.0,
+   "ultima_vez_jogado": "2026-12-21"
   },
   {
    "appid": 418240,
@@ -1812,7 +1812,7 @@
    "appid": 3669620,
    "nome": "Warhammer Survivors",
    "horas": 8.6,
-   "horas_ultimas_2_semanas": 1.0,
+   "horas_ultimas_2_semanas": 0.2,
    "ultima_vez_jogado": "2026-12-15"
   },
   {
