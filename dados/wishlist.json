@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-25T16:05:22+00:00",
- "total": 796,
+ "atualizado_em": "2026-12-26T15:25:06+00:00",
+ "total": 803,
  "dados": [
   {
    "appid": 12210,
@@ -4941,8 +4941,8 @@
   {
    "appid": 2908500,
    "nome": "Buggos 2",
-   "preco": "R$32,25",
-   "desconto_percentual": 60,
+   "preco": "R$80,63",
+   "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-01-11"
   },
@@ -6369,6 +6369,62 @@
    "desconto_percentual": null,
    "prioridade": 0,
    "adicionado_em": "2026-12-11"
+  },
+  {
+   "appid": 1215940,
+   "nome": "Forever Ago",
+   "preco": "R$47,99",
+   "desconto_percentual": 20,
+   "prioridade": 0,
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "appid": 2615540,
+   "nome": "VOID/BREAKER",
+   "preco": "R$47,99",
+   "desconto_percentual": 40,
+   "prioridade": 0,
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "appid": 3357960,
+   "nome": "KuloNiku: Bowl Up!",
+   "preco": "R$20,69",
+   "desconto_percentual": 40,
+   "prioridade": 0,
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "appid": 3224600,
+   "nome": "Am I Nima",
+   "preco": "R$57,99",
+   "desconto_percentual": null,
+   "prioridade": 0,
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "appid": 1206070,
+   "nome": "Phonopolis",
+   "preco": "R$50,24",
+   "desconto_percentual": 33,
+   "prioridade": 0,
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "appid": 1947910,
+   "nome": "OPUS: Prism Peak",
+   "preco": "R$69,30",
+   "desconto_percentual": 30,
+   "prioridade": 0,
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "appid": 3917700,
+   "nome": "Dicevaders",
+   "preco": "R$45,46",
+   "desconto_percentual": 15,
+   "prioridade": 0,
+   "adicionado_em": "2026-12-25"
   }
  ]
 }
