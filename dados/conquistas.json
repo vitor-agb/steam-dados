@@ -1,12 +1,19 @@
 {
- "atualizado_em": "2026-12-28T19:37:03+00:00",
- "total": 135,
+ "atualizado_em": "2026-12-29T09:45:19+00:00",
+ "total": 145,
  "dados": [
   {
    "appid": 1473350,
    "nome": "(the) Gnorp Apologue",
    "conquistas_feitas": 17,
    "conquistas_total": 17,
+   "percentual": 100.0
+  },
+  {
+   "appid": 2827560,
+   "nome": "100 Romantic Cats",
+   "conquistas_feitas": 100,
+   "conquistas_total": 100,
    "percentual": 100.0
   },
   {
@@ -73,11 +80,25 @@
    "percentual": 6.9
   },
   {
+   "appid": 2368190,
+   "nome": "Bem Feito",
+   "conquistas_feitas": 19,
+   "conquistas_total": 19,
+   "percentual": 100.0
+  },
+  {
    "appid": 409710,
    "nome": "BioShock Remastered",
    "conquistas_feitas": 0,
    "conquistas_total": 68,
    "percentual": 0.0
+  },
+  {
+   "appid": 1341220,
+   "nome": "BlackJack Math",
+   "conquistas_feitas": 2,
+   "conquistas_total": 5,
+   "percentual": 40.0
   },
   {
    "appid": 774361,
@@ -115,6 +136,13 @@
    "percentual": 0.0
   },
   {
+   "appid": 2118010,
+   "nome": "Chess Dungeons: Shubousha",
+   "conquistas_feitas": 21,
+   "conquistas_total": 23,
+   "percentual": 91.3
+  },
+  {
    "appid": 330020,
    "nome": "Children of Morta",
    "conquistas_feitas": 0,
@@ -148,6 +176,20 @@
    "conquistas_feitas": 4,
    "conquistas_total": 86,
    "percentual": 4.7
+  },
+  {
+   "appid": 1954020,
+   "nome": "Cupid Kiss",
+   "conquistas_feitas": 10,
+   "conquistas_total": 10,
+   "percentual": 100.0
+  },
+  {
+   "appid": 1787160,
+   "nome": "Cupid Nonogram",
+   "conquistas_feitas": 55,
+   "conquistas_total": 55,
+   "percentual": 100.0
   },
   {
    "appid": 1091500,
@@ -204,6 +246,13 @@
    "conquistas_feitas": 0,
    "conquistas_total": 45,
    "percentual": 0.0
+  },
+  {
+   "appid": 2606760,
+   "nome": "Doodle Harmony",
+   "conquistas_feitas": 100,
+   "conquistas_total": 100,
+   "percentual": 100.0
   },
   {
    "appid": 782330,
@@ -500,6 +549,13 @@
    "percentual": 100.0
   },
   {
+   "appid": 2618370,
+   "nome": "Mossy Pixels",
+   "conquistas_feitas": 18,
+   "conquistas_total": 18,
+   "percentual": 100.0
+  },
+  {
    "appid": 1369670,
    "nome": "Motor Town: Behind The Wheel",
    "conquistas_feitas": 4,
@@ -526,6 +582,13 @@
    "conquistas_feitas": 14,
    "conquistas_total": 20,
    "percentual": 70.0
+  },
+  {
+   "appid": 1820690,
+   "nome": "One Line",
+   "conquistas_feitas": 5,
+   "conquistas_total": 5,
+   "percentual": 100.0
   },
   {
    "appid": 2237970,
@@ -792,6 +855,13 @@
    "conquistas_feitas": 2,
    "conquistas_total": 40,
    "percentual": 5.0
+  },
+  {
+   "appid": 2795000,
+   "nome": "The WereCleaner",
+   "conquistas_feitas": 8,
+   "conquistas_total": 23,
+   "percentual": 34.8
   },
   {
    "appid": 973760,

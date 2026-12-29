@@ -1,13 +1,27 @@
 {
- "atualizado_em": "2026-12-28T19:35:45+00:00",
- "total": 268,
+ "atualizado_em": "2026-12-29T09:43:55+00:00",
+ "total": 337,
  "dados": [
+  {
+   "appid": 1870660,
+   "nome": "(Dis)assemble",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
   {
    "appid": 1473350,
    "nome": "(the) Gnorp Apologue",
    "horas": 35.7,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2024-01-07"
+  },
+  {
+   "appid": 2827560,
+   "nome": "100 Romantic Cats",
+   "horas": 0.2,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2025-11-01"
   },
   {
    "appid": 410110,
@@ -57,6 +71,13 @@
    "horas": 1.5,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-11-05"
+  },
+  {
+   "appid": 2002700,
+   "nome": "AI UNDER TEST",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 504390,
@@ -143,6 +164,27 @@
    "ultima_vez_jogado": "2026-10-02"
   },
   {
+   "appid": 2368190,
+   "nome": "Bem Feito",
+   "horas": 3.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-05-23"
+  },
+  {
+   "appid": 1473760,
+   "nome": "Beyond the Storm",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2669910,
+   "nome": "Bioguard",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 7670,
    "nome": "BioShock (2007)",
    "horas": 0.0,
@@ -178,6 +220,20 @@
    "ultima_vez_jogado": "2023-09-28"
   },
   {
+   "appid": 1341220,
+   "nome": "BlackJack Math",
+   "horas": 0.4,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-09-07"
+  },
+  {
+   "appid": 1520610,
+   "nome": "BlackJack Math Cross Numbers",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 774361,
    "nome": "Blasphemous",
    "horas": 1.2,
@@ -194,6 +250,13 @@
   {
    "appid": 738520,
    "nome": "Breathedge",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1596750,
+   "nome": "Buddy and Lucky Solitaire",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -220,6 +283,13 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 2058100,
+   "nome": "Capytales: A Folk Adventure",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1582650,
    "nome": "Caravan Sandwitch",
    "horas": 9.6,
@@ -227,11 +297,32 @@
    "ultima_vez_jogado": "2026-04-04"
   },
   {
+   "appid": 2921380,
+   "nome": "Caribbean Crashers",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1361760,
+   "nome": "Cartomante – Fortune Teller",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 2488370,
    "nome": "Cash Cleaner Simulator",
    "horas": 33.7,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2025-08-17"
+  },
+  {
+   "appid": 1673830,
+   "nome": "Cat Leather Jackets",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 593280,
@@ -248,11 +339,32 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 2547030,
+   "nome": "Catch Up",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-06-24"
+  },
+  {
+   "appid": 2308000,
+   "nome": "Centipede Gun",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1229240,
    "nome": "Chained Echoes",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2118010,
+   "nome": "Chess Dungeons: Shubousha",
+   "horas": 1.6,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-05-25"
   },
   {
    "appid": 330020,
@@ -264,6 +376,13 @@
   {
    "appid": 1153640,
    "nome": "Chorus",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2772900,
+   "nome": "Cipher Monk",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -285,6 +404,20 @@
   {
    "appid": 870780,
    "nome": "Control Ultimate Edition",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2919650,
+   "nome": "Cookard",
+   "horas": 0.3,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-05-14"
+  },
+  {
+   "appid": 2246120,
+   "nome": "Coralina",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -323,6 +456,20 @@
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1954020,
+   "nome": "Cupid Kiss",
+   "horas": 0.9,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-06-24"
+  },
+  {
+   "appid": 1787160,
+   "nome": "Cupid Nonogram",
+   "horas": 5.5,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-05-28"
   },
   {
    "appid": 928840,
@@ -388,6 +535,13 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 2485080,
+   "nome": "Death Elevator",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 897630,
    "nome": "Death Fungeon",
    "horas": 0.0,
@@ -428,6 +582,20 @@
    "horas": 2.9,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2025-01-12"
+  },
+  {
+   "appid": 1577260,
+   "nome": "Dininho Adventures: Definitive Edition",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1616870,
+   "nome": "Dininho Space Adventure",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 632470,
@@ -479,11 +647,32 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 2372580,
+   "nome": "Dominoes Colors",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2606760,
+   "nome": "Doodle Harmony",
+   "horas": 0.2,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-08-02"
+  },
+  {
    "appid": 782330,
    "nome": "DOOM Eternal",
    "horas": 52.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2025-08-30"
+  },
+  {
+   "appid": 2457890,
+   "nome": "DRACOMATON",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 442070,
@@ -540,6 +729,13 @@
    "horas": 25.2,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-10-23"
+  },
+  {
+   "appid": 1729170,
+   "nome": "Eternal Warfare",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 227300,
@@ -633,6 +829,20 @@
    "ultima_vez_jogado": "2024-06-24"
   },
   {
+   "appid": 2349100,
+   "nome": "Flipper Soccer",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1716390,
+   "nome": "Floating Farmer",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 542050,
    "nome": "Forgotton Anne",
    "horas": 0.0,
@@ -645,6 +855,13 @@
    "horas": 4.5,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2023-04-29"
+  },
+  {
+   "appid": 2534450,
+   "nome": "Geko: In Search Of The Big Fly",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 2231380,
@@ -691,6 +908,13 @@
   {
    "appid": 858710,
    "nome": "Gravity Circuit",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1825040,
+   "nome": "Grow Flow",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -836,6 +1060,20 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 2219520,
+   "nome": "Isolated Room",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1017650,
+   "nome": "It's a Long Way To the Top (If You Wanna Be a CEO)",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1084160,
    "nome": "Jagged Alliance 3",
    "horas": 0.8,
@@ -845,6 +1083,13 @@
   {
    "appid": 283270,
    "nome": "Jagged Alliance Gold",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1744400,
+   "nome": "Jujubos Puzzle",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -862,6 +1107,13 @@
    "horas": 16.2,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-03-06"
+  },
+  {
+   "appid": 2553590,
+   "nome": "Keo and the Cosmic Crystals",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 379430,
@@ -883,6 +1135,13 @@
    "horas": 1.3,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2023-12-13"
+  },
+  {
+   "appid": 1601040,
+   "nome": "Leaf on Wind",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 978520,
@@ -920,6 +1179,13 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 1144290,
+   "nome": "Lucid Nina",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1507190,
    "nome": "Machinika Museum",
    "horas": 0.0,
@@ -929,6 +1195,13 @@
   {
    "appid": 40990,
    "nome": "Mafia",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1511950,
+   "nome": "Magellania",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -993,7 +1266,7 @@
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
    "horas": 71.2,
-   "horas_ultimas_2_semanas": 16.8,
+   "horas_ultimas_2_semanas": 14.6,
    "ultima_vez_jogado": "2026-12-18"
   },
   {
@@ -1006,13 +1279,20 @@
   {
    "appid": 3846120,
    "nome": "MineMogul",
-   "horas": 3.6,
-   "horas_ultimas_2_semanas": 3.6,
-   "ultima_vez_jogado": "2026-12-21"
+   "horas": 4.4,
+   "horas_ultimas_2_semanas": 4.4,
+   "ultima_vez_jogado": "2026-12-29"
   },
   {
    "appid": 481870,
    "nome": "Mini Thief",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2323540,
+   "nome": "Mirrored Souls",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1053,6 +1333,13 @@
    "ultima_vez_jogado": "2026-08-21"
   },
   {
+   "appid": 2618370,
+   "nome": "Mossy Pixels",
+   "horas": 1.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-01-03"
+  },
+  {
    "appid": 1369670,
    "nome": "Motor Town: Behind The Wheel",
    "horas": 13.9,
@@ -1060,8 +1347,22 @@
    "ultima_vez_jogado": "2026-09-04"
   },
   {
+   "appid": 1572230,
+   "nome": "Nami",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 640700,
    "nome": "Narvas",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1726050,
+   "nome": "Neon Depth",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1102,8 +1403,43 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 865800,
+   "nome": "Octo Gravity",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2439640,
+   "nome": "Old Boy",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1200580,
    "nome": "One Gun Guy",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1820690,
+   "nome": "One Line",
+   "horas": 0.5,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-06-13"
+  },
+  {
+   "appid": 1871500,
+   "nome": "One Line: Letters and Codes",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2615810,
+   "nome": "One Night in Kawami",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1179,6 +1515,13 @@
    "ultima_vez_jogado": "2025-11-27"
   },
   {
+   "appid": 2178280,
+   "nome": "Pengreens",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 3144950,
    "nome": "Pet Lands",
    "horas": 0.0,
@@ -1214,6 +1557,13 @@
    "ultima_vez_jogado": "2023-12-08"
   },
   {
+   "appid": 1448030,
+   "nome": "Press Any Button",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 108600,
    "nome": "Project Zomboid",
    "horas": 101.3,
@@ -1226,6 +1576,13 @@
    "horas": 18.1,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-01-19"
+  },
+  {
+   "appid": 2602270,
+   "nome": "Puma: the Cat",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 1478220,
@@ -1244,6 +1601,13 @@
   {
    "appid": 1355090,
    "nome": "RAILGRADE",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 723130,
+   "nome": "Railgunners",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1319,6 +1683,13 @@
    "ultima_vez_jogado": "2026-12-06"
   },
   {
+   "appid": 3187030,
+   "nome": "Satisfactory Modeler",
+   "horas": 24.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2026-01-26"
+  },
+  {
    "appid": 813540,
    "nome": "Scheming Through The Zombie Apocalypse: The Beginning",
    "horas": 0.0,
@@ -1335,6 +1706,20 @@
   {
    "appid": 635850,
    "nome": "Sentience: The Android's Tale",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2905180,
+   "nome": "Shade Silver",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2341450,
+   "nome": "SHADE The Border Collie Flycatcher",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1373,6 +1758,13 @@
    "horas": 3.4,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-10-11"
+  },
+  {
+   "appid": 619320,
+   "nome": "Skatemasta Tcheco",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 1144770,
@@ -1429,6 +1821,13 @@
    "horas": 7.3,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-06-30"
+  },
+  {
+   "appid": 1484600,
+   "nome": "Stand By Me",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 413150,
@@ -1529,8 +1928,22 @@
    "ultima_vez_jogado": null
   },
   {
+   "appid": 1990400,
+   "nome": "Tales of Ágaris",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1026400,
    "nome": "Tamashii",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1208490,
+   "nome": "TAXIDERMY",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1634,6 +2047,13 @@
    "ultima_vez_jogado": "2026-08-19"
   },
   {
+   "appid": 2065200,
+   "nome": "The Stone Cutter and the Mountain Spirit",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 257510,
    "nome": "The Talos Principle",
    "horas": 1.6,
@@ -1643,6 +2063,27 @@
   {
    "appid": 835960,
    "nome": "The Talos Principle 2",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2619300,
+   "nome": "The Unknown Fear",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2795000,
+   "nome": "The WereCleaner",
+   "horas": 0.5,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": "2024-06-24"
+  },
+  {
+   "appid": 3584190,
+   "nome": "Three Sisters",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1704,6 +2145,27 @@
    "ultima_vez_jogado": "2023-08-20"
   },
   {
+   "appid": 1522300,
+   "nome": "Trenga Unlimited",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2518550,
+   "nome": "Triplets Trouble!!!",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 2323550,
+   "nome": "UDO",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
    "appid": 1035510,
    "nome": "Ultimate Zombie Defense",
    "horas": 0.0,
@@ -1730,6 +2192,13 @@
    "horas": 2.8,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-10-14"
+  },
+  {
+   "appid": 2575100,
+   "nome": "V-Monsters: Digital Farm",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   },
   {
    "appid": 5711280,
@@ -1812,7 +2281,7 @@
    "appid": 3669620,
    "nome": "Warhammer Survivors",
    "horas": 8.6,
-   "horas_ultimas_2_semanas": 0.2,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-12-15"
   },
   {
@@ -1839,6 +2308,13 @@
   {
    "appid": 2747770,
    "nome": "Wednesdays",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
+  },
+  {
+   "appid": 1515800,
+   "nome": "Welcome Back",
    "horas": 0.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": null
@@ -1877,6 +2353,13 @@
    "horas": 1.0,
    "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-08-28"
+  },
+  {
+   "appid": 1787210,
+   "nome": "YOKAIWARE",
+   "horas": 0.0,
+   "horas_ultimas_2_semanas": 0.0,
+   "ultima_vez_jogado": null
   }
  ]
 }
