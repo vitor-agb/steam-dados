@@ -57,6 +57,7 @@ def biblioteca():
         steamid=STEAM_ID,
         include_appinfo=1,
         include_played_free_games=1,
+        skip_unvetted_apps="false",
         format="json",
     )
     jogos_api = ((d or {}).get("response") or {}).get("games")
