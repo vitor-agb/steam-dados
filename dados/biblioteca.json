@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T16:59:19+00:00",
+ "atualizado_em": "2027-01-02T15:55:26+00:00",
  "total": 337,
  "dados": [
   {
@@ -1266,7 +1266,7 @@
    "appid": 1449560,
    "nome": "Metro Exodus Enhanced Edition",
    "horas": 71.2,
-   "horas_ultimas_2_semanas": 1.1,
+   "horas_ultimas_2_semanas": 0.0,
    "ultima_vez_jogado": "2026-12-18"
   },
   {
@@ -1279,9 +1279,9 @@
   {
    "appid": 3846120,
    "nome": "MineMogul",
-   "horas": 12.4,
-   "horas_ultimas_2_semanas": 12.4,
-   "ultima_vez_jogado": "2027-01-01"
+   "horas": 17.7,
+   "horas_ultimas_2_semanas": 17.7,
+   "ultima_vez_jogado": "2027-01-02"
   },
   {
    "appid": 481870,
@@ -1727,9 +1727,9 @@
   {
    "appid": 750920,
    "nome": "Shadow of the Tomb Raider",
-   "horas": 24.8,
-   "horas_ultimas_2_semanas": 15.9,
-   "ultima_vez_jogado": "2026-12-31"
+   "horas": 25.4,
+   "horas_ultimas_2_semanas": 14.6,
+   "ultima_vez_jogado": "2027-01-02"
   },
   {
    "appid": 418240,
